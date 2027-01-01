@@ -1,0 +1,15 @@
+# it will take time for bulk of pdfs to load at once which take alot of time and memory
+
+#  so langchain provides a feature to load the pdfs 
+
+# load(): eager loading -> loads everything at once
+        #  returns: a list of Document objects
+        # best when : dealing with small docs 
+        #  when to use: when we want everything loaded upfront.
+
+        
+#  lazy_load() : loads on demand i.e. when the document is requested to be loaded, it will be loaded at that time and not before that.
+                # provides a generator of document objects
+                # documents are not loaded at once they are fetched on demand when requested 
+                # best when: dealing with large documents or a large number of docs
+                # when to use : when we want to stream processing(e.g. chunking, embedding) without a lot of memory
