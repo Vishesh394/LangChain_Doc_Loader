@@ -1,0 +1,11 @@
+customer_id,name,city,age,product,quantity,unit_price,order_date
+1001,Aarav Sharma,Jaipur,28,Laptop Stand,1,899.0,2026-11-02
+1002,Meera Patel,Ahmedabad,34,Wireless Mouse,2,549.0,2026-11-04
+1003,Kabir Singh,Delhi,22,USB-C Cable,3,199.0,2026-11-05
+1004,Ananya Gupta,Lucknow,31,Mechanical Keyboard,1,2499.0,2026-11-08
+1005,Rohan Verma,Jaipur,26,Webcam,1,1799.0,2026-11-10
+1006,Sana Khan,Bhopal,29,Wireless Mouse,1,549.0,2026-11-12
+1007,Ishaan Rao,Pune,37,Laptop Stand,2,899.0,2026-11-15
+1008,Diya Joshi,Indore,24,USB-C Cable,2,199.0,2026-11-18
+1009,Arjun Nair,Kochi,41,Mechanical Keyboard,1,2499.0,2026-11-21
+1010,Tara Das,Kolkata,30,Webcam,2,1799.0,2026-11-25
